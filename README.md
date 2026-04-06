@@ -1,4 +1,4 @@
-# MulDimIF
+# [ACL 2026] MulDimIF
 ## A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models
 
 > Data and code for the paper [A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models](https://arxiv.org/abs/2505.07591)
@@ -19,6 +19,7 @@ Instruction following evaluates large language models (LLMs) on their ability to
 
 ## What's New
 
+- **[2026/04/06]** The paper has been accepted by ACL 2026.
 - **[2025/05/13]** The resource is also available in [Huggingface](https://huggingface.co/datasets/Junjie-Ye/MulDimIF).
 - **[2025/05/13]** Release the data and code.
 - **[2025/05/13]** Paper available on [Arxiv](https://arxiv.org/abs/2505.07591).
