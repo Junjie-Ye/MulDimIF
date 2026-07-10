@@ -1,7 +1,7 @@
 # [ACL 2026] MulDimIF
 ## A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models
 
-> Data and code for the paper [A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models](https://arxiv.org/abs/2505.07591)
+> Data and code for the paper [A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models](https://aclanthology.org/2026.findings-acl.99/)
 
 Junjie Ye
 
@@ -241,13 +241,36 @@ The GRPO algorithm is built upon [VeRL](https://github.com/volcengine/verl).
 If you find this project useful in your research, please cite:
 
 ```bibtex
-@misc{MulDimIF,
-      title={A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models}, 
-      author={Junjie Ye and Caishuang Huang and Zhuohan Chen and Wenjie Fu and Chenyuan Yang and Leyi Yang and Yilong Wu and Peng Wang and Meng Zhou and Xiaolong Yang and Tao Gui and Qi Zhang and Zhongchao Shi and Jianping Fan and Xuanjing Huang},
-      year={2025},
-      eprint={2505.07591},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2505.07591}, 
+@inproceedings{MulDimIF,
+  author       = {Junjie Ye and
+                  Caishuang Huang and
+                  Zhuohan Chen and
+                  Wenjie Fu and
+                  Chenyuan Yang and
+                  Leyi Yang and
+                  Yilong Wu and
+                  Peng Wang and
+                  Meng Zhou and
+                  Xiaolong Yang and
+                  Tao Gui and
+                  Qi Zhang and
+                  Zhongchao Shi and
+                  Jianping Fan and
+                  Xuanjing Huang},
+  editor       = {Maria Liakata and
+                  Viviane P. Moreira and
+                  Jiajun Zhang and
+                  David Jurgens},
+  title        = {MulDimIF: {A} Multi-Dimensional Constraint Framework for Evaluating
+                  and Improving Instruction Following in Large Language Models},
+  booktitle    = {Findings of the Association for Computational Linguistics, {ACL} 2026,
+                  San Diego, California, United States, July 2-7, 2026},
+  pages        = {2078--2104},
+  publisher    = {Association for Computational Linguistics},
+  year         = {2026},
+  url          = {https://aclanthology.org/2026.findings-acl.99/},
+  timestamp    = {Tue, 07 Jul 2026 07:43:46 +0200},
+  biburl       = {https://dblp.org/rec/conf/acl/YeHCFYYWWZYGZSF26.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 ```
